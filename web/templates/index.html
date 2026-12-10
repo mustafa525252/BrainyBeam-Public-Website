@@ -1,0 +1,2160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Class Assignment Help provides academic guidance, learning support and assignment assistance.">
+
+    <meta name="theme-color" content="#14233f">
+
+    <title>Class Assignment Help | Academic Support</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+/* =========================================
+   CLASS ASSIGNMENT HELP
+   Academic Homepage Stylesheet
+========================================= */
+
+:root {
+    --navy: #14233f;
+    --navy-dark: #0c172c;
+    --navy-light: #203655;
+
+    --gold: #c4a36a;
+    --gold-light: #e5d5b5;
+
+    --ivory: #faf9f6;
+    --white: #ffffff;
+
+    --text: #26344a;
+    --muted: #788397;
+
+    --border: #e9e7e1;
+    --section-bg: #f5f4f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+}
+
+a {
+    text-decoration: none;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* BUTTONS */
+
+.btn-primary-custom {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 14px 25px;
+
+    color: var(--navy);
+    background: var(--gold);
+
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background: var(--gold-light);
+    border-color: var(--gold-light);
+    color: var(--navy);
+    transform: translateY(-2px);
+}
+
+.btn-outline-custom {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 25px;
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 5px;
+
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: rgba(255,255,255,0.98);
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+
+    transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+    padding: 12px 0;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    height: 45px;
+    width: 45px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--navy);
+    color: var(--gold);
+
+    border-radius: 5px;
+    font-size: 19px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.3;
+}
+
+.brand-text small {
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.navbar-nav {
+    gap: 8px;
+}
+
+.navbar .nav-link {
+    color: #4b5870;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 11px !important;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #a17e47;
+}
+
+.navbar-toggler {
+    border: none;
+    box-shadow: none !important;
+    font-size: 22px;
+    color: var(--navy);
+}
+
+.nav-cta {
+    padding: 11px 17px;
+}
+
+/* HERO */
+
+.hero-section {
+    min-height: 700px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=2000&q=85")
+        center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(12,23,44,0.97) 0%,
+            rgba(12,23,44,0.88) 50%,
+            rgba(12,23,44,0.45) 100%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 760px;
+    padding: 110px 0;
+}
+
+.hero-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--gold-light);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin-bottom: 25px;
+}
+
+.hero-label span {
+    height: 1px;
+    width: 35px;
+    background: var(--gold);
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: clamp(44px, 6vw, 72px);
+    line-height: 1.13;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: var(--gold-light);
+}
+
+.hero-content > p {
+    max-width: 620px;
+    color: #d0d7e2;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-note {
+    margin-top: 35px;
+    color: #c8d0dc;
+    font-size: 12px;
+}
+
+.hero-note i {
+    color: var(--gold);
+    margin-right: 8px;
+}
+
+.hero-bottom-decoration {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+
+    width: 30%;
+    height: 5px;
+
+    background: var(--gold);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.section-tag {
+    display: inline-block;
+
+    color: #9a7945;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 17px;
+}
+
+.section-heading h2,
+.trust-content h2 {
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 span,
+.trust-content h2 span {
+    color: #a17e47;
+}
+
+.section-heading > p {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+/* SERVICES */
+
+.services-section {
+    background: var(--ivory);
+}
+
+.service-card {
+    background: white;
+
+    height: 100%;
+    padding: 35px 30px;
+
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+
+    box-shadow: 0 15px 35px rgba(20,35,63,0.08);
+}
+
+.service-icon {
+    height: 58px;
+    width: 58px;
+
+    display: grid;
+    place-items: center;
+
+    background: #f4efe5;
+    color: #9a7945;
+
+    border-radius: 5px;
+    font-size: 22px;
+
+    margin-bottom: 25px;
+}
+
+.service-card h3 {
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 72px;
+}
+
+.service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #997843;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    margin-top: 15px;
+}
+
+.service-link:hover {
+    color: var(--navy);
+}
+
+/* TRUST / PROOF */
+
+.trust-section {
+    background: white;
+}
+
+.trust-image-wrapper {
+    position: relative;
+    padding: 0 0 25px 25px;
+}
+
+.trust-image-wrapper::before {
+    content: "";
+
+    position: absolute;
+    top: -15px;
+    left: 0;
+
+    height: 80%;
+    width: 80%;
+
+    background: #f0e9db;
+    z-index: 0;
+}
+
+.trust-image {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    height: 450px;
+
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.image-caption {
+    position: absolute;
+    z-index: 2;
+
+    left: 0;
+    bottom: 0;
+
+    padding: 17px 22px;
+
+    background: var(--navy);
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 4px;
+}
+
+.image-caption i {
+    color: var(--gold);
+    margin-right: 8px;
+}
+
+.trust-content {
+    padding-left: 25px;
+}
+
+.trust-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.trust-feature {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 23px;
+}
+
+.feature-icon {
+    min-width: 37px;
+    height: 37px;
+
+    display: grid;
+    place-items: center;
+
+    color: #92703d;
+    background: #f4efe5;
+
+    border-radius: 50%;
+}
+
+.trust-feature h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.trust-feature p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #997843;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    margin-top: 15px;
+}
+
+/* PROCESS */
+
+.process-section {
+    background: var(--section-bg);
+}
+
+.process-card {
+    height: 100%;
+
+    text-align: center;
+    padding: 25px 18px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.process-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: #9a7945;
+
+    margin-bottom: 15px;
+}
+
+.process-icon {
+    height: 58px;
+    width: 58px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 0 auto 20px;
+
+    color: var(--navy);
+    background: #f4efe5;
+
+    font-size: 21px;
+    border-radius: 50%;
+}
+
+.process-card h3 {
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.process-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* PRICING CTA */
+
+.pricing-section {
+    background:
+        linear-gradient(rgba(12,23,44,0.94), rgba(12,23,44,0.94)),
+        url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=85")
+        center/cover no-repeat;
+
+    padding: 95px 0;
+}
+
+.pricing-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.light-tag {
+    color: var(--gold-light);
+}
+
+.pricing-content h2 {
+    color: white;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.pricing-content h2 span {
+    color: var(--gold-light);
+}
+
+.pricing-content p {
+    color: #c7d0de;
+    font-size: 15px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* FAQ */
+
+.faq-section {
+    background: var(--ivory);
+}
+
+.custom-accordion .accordion-item {
+    border: 1px solid var(--border);
+    border-radius: 5px !important;
+
+    background: white;
+    overflow: hidden;
+
+    margin-bottom: 13px;
+}
+
+.custom-accordion .accordion-button {
+    padding: 22px 25px;
+
+    color: var(--navy);
+    background: white;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    box-shadow: none !important;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    color: #9a7945;
+    background: white;
+}
+
+.custom-accordion .accordion-button::after {
+    background-size: 15px;
+}
+
+.custom-accordion .accordion-body {
+    padding: 0 25px 23px;
+
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* CONTACT CTA */
+
+.contact-section {
+    background: white;
+}
+
+.contact-card {
+    position: relative;
+    overflow: hidden;
+
+    background: var(--navy);
+    border-radius: 6px;
+
+    padding: 70px 35px;
+}
+
+.contact-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 750px;
+    margin: auto;
+
+    text-align: center;
+}
+
+.contact-content h2 {
+    color: white;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.contact-content h2 span {
+    color: var(--gold-light);
+}
+
+.contact-content p {
+    color: #c7d0de;
+    font-size: 14px;
+    max-width: 620px;
+    margin: 0 auto 30px;
+}
+
+.contact-decoration {
+    position: absolute;
+
+    right: -40px;
+    bottom: -90px;
+
+    color: rgba(255,255,255,0.04);
+    font-size: 280px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--navy-dark);
+    color: #aeb9ca;
+
+    padding: 65px 0 20px;
+}
+
+.footer .brand-name {
+    color: white;
+}
+
+.footer .brand-text small {
+    color: #aeb9ca;
+}
+
+.footer-description {
+    max-width: 370px;
+
+    color: #aeb9ca;
+    font-size: 13px;
+    line-height: 1.9;
+
+    margin-top: 22px;
+}
+
+.footer h4 {
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-bottom: 23px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 13px;
+    font-size: 12px;
+}
+
+.footer-links a {
+    color: #aeb9ca;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--gold-light);
+}
+
+.footer-links i {
+    margin-right: 8px;
+    color: var(--gold);
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    border-top: 1px solid rgba(255,255,255,0.12);
+
+    margin-top: 40px;
+    padding-top: 20px;
+
+    font-size: 12px;
+    color: #8996aa;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.footer-bottom a {
+    color: var(--gold-light);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1199px) {
+
+    .navbar .nav-link {
+        padding: 10px 8px !important;
+    }
+
+    .nav-cta {
+        padding: 11px 13px;
+    }
+
+}
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        padding-top: 20px;
+    }
+
+    .navbar-nav {
+        align-items: stretch !important;
+    }
+
+    .navbar .nav-link {
+        padding: 11px 0 !important;
+    }
+
+    .nav-cta {
+        margin-top: 10px;
+        justify-content: center;
+    }
+
+    .trust-content {
+        padding-left: 0;
+    }
+
+    .trust-image {
+        height: 400px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .hero-section {
+        min-height: 650px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding: 100px 10px 80px;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .hero-content > p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-heading h2,
+    .trust-content h2 {
+        font-size: 34px;
+    }
+
+    .trust-image {
+        height: 330px;
+    }
+
+    .trust-image-wrapper {
+        padding-left: 15px;
+    }
+
+    .contact-card {
+        padding: 55px 20px;
+    }
+
+    .pricing-section {
+        padding: 75px 0;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .brand-name {
+        font-size: 15px;
+    }
+
+    .brand-text small {
+        font-size: 8px;
+    }
+
+    .brand-icon {
+        height: 40px;
+        width: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        padding: 13px 18px;
+        font-size: 12px;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+}
+
+    </style>
+    <!-- Custom CSS -->
+    <!-- <link rel="stylesheet" href="../static/css/style.css"> -->
+
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+
+        <div class="container">
+
+            <a class="navbar-brand brand" href="#home">
+
+                <div class="brand-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div class="brand-text">
+                    <span class="brand-name">Class Assignment Help</span>
+                    <small>Academic Guidance & Learning</small>
+                </div>
+
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarContent"
+                aria-controls="navbarContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#trust">Why Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#process">Our Process</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQs</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a href="#contact" class="btn-primary-custom nav-cta">
+                            Get in Touch
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero-section" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-8">
+
+                    <div class="hero-content">
+
+                        <div class="hero-label">
+                            <span></span>
+                            Academic Guidance & Learning Support
+                        </div>
+
+                        <h1>
+                            Learn Better.
+                            <span>Achieve More.</span>
+                        </h1>
+
+                        <p>
+                            Make your academic journey more organized
+                            and productive with structured guidance,
+                            subject support and learning resources
+                            designed to help you move forward with confidence.
+                        </p>
+
+                        <div class="hero-buttons">
+
+                            <a href="#contact" class="btn-primary-custom">
+                                Explore Academic Support
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                            <a href="#services" class="btn-outline-custom">
+                                Explore Services
+                            </a>
+
+                        </div>
+
+                        <div class="hero-note">
+
+                            <i class="fa-solid fa-graduation-cap"></i>
+
+                            Supporting academic understanding
+                            and independent learning.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-bottom-decoration"></div>
+
+    </section>
+
+
+    <!-- ================= SERVICE HIGHLIGHTS ================= -->
+
+    <section class="section-padding services-section" id="services">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-tag">OUR SERVICES</span>
+
+                <h2>
+                    Academic Support for
+                    <span>Every Learning Need</span>
+                </h2>
+
+                <p>
+                    Explore different areas of academic guidance
+                    designed to support your learning journey.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Service 1 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+
+                        <h3>Assignment Guidance</h3>
+
+                        <p>
+                            Understand assignment requirements,
+                            organize your ideas and approach
+                            academic tasks systematically.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Service 2 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+
+                        <h3>Project Guidance</h3>
+
+                        <p>
+                            Get guidance with project planning,
+                            research organization and
+                            academic presentation.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Service 3 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+
+                        <h3>Subject Learning</h3>
+
+                        <p>
+                            Improve your understanding of
+                            academic subjects through
+                            structured learning support.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Service 4 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+
+                        <h3>Research Guidance</h3>
+
+                        <p>
+                            Learn how to organize research,
+                            develop ideas and structure
+                            academic content.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Service 5 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-file-circle-check"></i>
+                        </div>
+
+                        <h3>Review & Feedback</h3>
+
+                        <p>
+                            Strengthen clarity, organization
+                            and presentation through
+                            constructive feedback.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Service 6 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+
+                        <h3>Study Planning</h3>
+
+                        <p>
+                            Organize your academic responsibilities
+                            and develop productive
+                            study routines.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= TRUST / PROOF ================= -->
+
+    <section class="section-padding trust-section" id="trust">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+
+                    <div class="trust-image-wrapper">
+
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1000&q=85"
+                            alt="Academic books and study materials"
+                            class="trust-image">
+
+                        <div class="image-caption">
+                            <i class="fa-solid fa-book-open"></i>
+                            Learning Through Understanding
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-6">
+
+                    <div class="trust-content">
+
+                        <span class="section-tag">OUR APPROACH</span>
+
+                        <h2>
+                            Building Confidence
+                            Through <span>Learning</span>
+                        </h2>
+
+                        <p class="trust-description">
+                            Academic progress is not only about
+                            completing tasks. It is also about
+                            developing knowledge, understanding
+                            concepts and improving independent
+                            learning skills.
+                        </p>
+
+
+                        <div class="trust-feature">
+
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+
+                            <div>
+                                <h4>Structured Guidance</h4>
+
+                                <p>
+                                    Approach complex academic
+                                    requirements through organized steps.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="trust-feature">
+
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+
+                            <div>
+                                <h4>Learning-Focused Support</h4>
+
+                                <p>
+                                    Focus on subject understanding
+                                    and independent academic development.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="trust-feature">
+
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+
+                            <div>
+                                <h4>Clear Communication</h4>
+
+                                <p>
+                                    Understand expectations,
+                                    requirements and next steps clearly.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <a href="#contact" class="text-link">
+                            Discuss Your Requirements
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROCESS ================= -->
+
+    <section class="section-padding process-section" id="process">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-tag">HOW IT WORKS</span>
+
+                <h2>
+                    A Simple and
+                    <span>Structured Process</span>
+                </h2>
+
+                <p>
+                    Understand the process from your first enquiry
+                    to receiving academic guidance.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="process-card">
+
+                        <div class="process-number">01</div>
+
+                        <div class="process-icon">
+                            <i class="fa-solid fa-message"></i>
+                        </div>
+
+                        <h3>Share Requirements</h3>
+
+                        <p>
+                            Explain your academic requirements
+                            and the type of guidance you need.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="process-card">
+
+                        <div class="process-number">02</div>
+
+                        <div class="process-icon">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+
+                        <h3>Discuss Your Needs</h3>
+
+                        <p>
+                            Review the requirements and
+                            identify the areas that need support.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="process-card">
+
+                        <div class="process-number">03</div>
+
+                        <div class="process-icon">
+                            <i class="fa-solid fa-book-open-reader"></i>
+                        </div>
+
+                        <h3>Get Guidance</h3>
+
+                        <p>
+                            Follow a structured approach to
+                            learning and academic preparation.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="process-card">
+
+                        <div class="process-number">04</div>
+
+                        <div class="process-icon">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+
+                        <h3>Review & Improve</h3>
+
+                        <p>
+                            Review your understanding and
+                            identify opportunities for improvement.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PRICING CTA ================= -->
+
+    <section class="pricing-section" id="pricing">
+
+        <div class="container">
+
+            <div class="pricing-content text-center">
+
+                <span class="section-tag light-tag">
+                    PRICING INFORMATION
+                </span>
+
+                <h2>
+                    Find the Right Academic
+                    <span>Support for Your Needs</span>
+                </h2>
+
+                <p>
+                    Have a specific academic requirement?
+                    Contact us to discuss the available support
+                    options and applicable pricing.
+                </p>
+
+                <a href="#contact" class="btn-primary-custom">
+                    Request Pricing Information
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FAQ SECTION ================= -->
+
+    <section class="section-padding faq-section" id="faq">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-tag">FREQUENTLY ASKED QUESTIONS</span>
+
+                <h2>
+                    Answers to Common
+                    <span>Questions</span>
+                </h2>
+
+                <p>
+                    Find general information about academic guidance
+                    and the support process.
+                </p>
+
+            </div>
+
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-9">
+
+                    <div class="accordion custom-accordion" id="faqAccordion">
+
+
+                        <!-- FAQ 1 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqOne"
+                                    aria-expanded="true"
+                                    aria-controls="faqOne">
+
+                                    What type of academic support is available?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="faqOne"
+                                class="accordion-collapse collapse show"
+                                data-bs-parent="#faqAccordion">
+
+                                <div class="accordion-body">
+
+                                    Academic guidance may cover assignment
+                                    understanding, project planning,
+                                    research guidance, subject learning
+                                    and academic feedback. Actual
+                                    service availability should be confirmed.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FAQ 2 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqTwo"
+                                    aria-expanded="false"
+                                    aria-controls="faqTwo">
+
+                                    How can I request academic guidance?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="faqTwo"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#faqAccordion">
+
+                                <div class="accordion-body">
+
+                                    You can contact the service provider
+                                    and share your subject, requirements
+                                    and the type of academic guidance
+                                    you are looking for.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FAQ 3 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqThree"
+                                    aria-expanded="false"
+                                    aria-controls="faqThree">
+
+                                    How is the pricing determined?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="faqThree"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#faqAccordion">
+
+                                <div class="accordion-body">
+
+                                    Pricing information has not yet
+                                    been provided. Please contact
+                                    the service provider to confirm
+                                    applicable pricing and options.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FAQ 4 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqFour"
+                                    aria-expanded="false"
+                                    aria-controls="faqFour">
+
+                                    Can I discuss my requirements before proceeding?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="faqFour"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#faqAccordion">
+
+                                <div class="accordion-body">
+
+                                    Yes. You can use the contact section
+                                    to enquire about your requirements,
+                                    available options and the next steps.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FAQ 5 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqFive"
+                                    aria-expanded="false"
+                                    aria-controls="faqFive">
+
+                                    Does academic guidance replace my own work?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="faqFive"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#faqAccordion">
+
+                                <div class="accordion-body">
+
+                                    No. Academic guidance should support
+                                    your learning and understanding.
+                                    Students remain responsible for
+                                    completing their own work and
+                                    following their institution's
+                                    academic integrity requirements.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FAQ 6 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faqSix"
+                                    aria-expanded="false"
+                                    aria-controls="faqSix">
+
+                                    How can I get more information?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="faqSix"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#faqAccordion">
+
+                                <div class="accordion-body">
+
+                                    Use the contact section to
+                                    enquire about the available
+                                    information and support options.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT CTA ================= -->
+
+    <section class="contact-section section-padding" id="contact">
+
+        <div class="container">
+
+            <div class="contact-card">
+
+                <div class="contact-content">
+
+                    <span class="section-tag light-tag">
+                        GET IN TOUCH
+                    </span>
+
+                    <h2>
+                        Let's Discuss Your
+                        <span>Academic Requirements.</span>
+                    </h2>
+
+                    <p>
+                        Have questions or need additional information?
+                        Get in touch to discuss your requirements
+                        and explore the available academic
+                        guidance options.
+                    </p>
+
+                    <!-- Configure official contact destination before publishing -->
+                    <a href="#"
+                        class="btn-primary-custom"
+                        id="contactButton">
+
+                        Contact Us
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="contact-decoration">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row g-5">
+
+                <!-- Brand -->
+
+                <div class="col-lg-5">
+
+                    <a href="#home" class="navbar-brand brand">
+
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <div class="brand-text">
+                            <span class="brand-name">Class Assignment Help</span>
+                            <small>Academic Guidance & Learning</small>
+                        </div>
+
+                    </a>
+
+                    <p class="footer-description">
+
+                        A learning-focused academic support concept
+                        designed to encourage understanding,
+                        structured learning and academic development.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+
+                <div class="col-6 col-lg-2">
+
+                    <h4>Quick Links</h4>
+
+                    <ul class="footer-links">
+
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#trust">Our Approach</a></li>
+                        <li><a href="#process">Our Process</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Explore -->
+
+                <div class="col-6 col-lg-2">
+
+                    <h4>Explore</h4>
+
+                    <ul class="footer-links">
+
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#contact">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Contact -->
+
+                <div class="col-lg-3">
+
+                    <h4>Contact Information</h4>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <i class="fa-regular fa-envelope"></i>
+                            Official email to be added
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            Official phone to be added
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="currentYear"></span>
+                    Class Assignment Help. All rights reserved.
+                </p>
+
+                <a href="#home">
+                    Back to Top
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <!-- <script src="../static/js/script.js"></script> -->
+<script>
+
+/* =========================================
+   CLASS ASSIGNMENT HELP
+   Homepage JavaScript
+========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Automatically update copyright year
+    const currentYear = document.getElementById("currentYear");
+
+    if (currentYear) {
+        currentYear.textContent = new Date().getFullYear();
+    }
+
+
+    // Navbar scroll effect
+    const navbar = document.getElementById("mainNav");
+
+    function updateNavbar() {
+
+        if (window.scrollY > 50) {
+            navbar.classList.add("scrolled");
+        } else {
+            navbar.classList.remove("scrolled");
+        }
+
+    }
+
+    if (navbar) {
+        window.addEventListener("scroll", updateNavbar);
+        updateNavbar();
+    }
+
+
+    // Close mobile navigation after clicking a link
+    const navLinks = document.querySelectorAll(
+        ".navbar-nav .nav-link, .navbar-nav .nav-cta"
+    );
+
+    const navbarContent = document.getElementById("navbarContent");
+
+    navLinks.forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            if (
+                navbarContent &&
+                navbarContent.classList.contains("show")
+            ) {
+
+                const collapseInstance =
+                    bootstrap.Collapse.getOrCreateInstance(navbarContent);
+
+                collapseInstance.hide();
+
+            }
+
+        });
+
+    });
+
+
+    // Highlight active navigation link
+    const sections = document.querySelectorAll(
+        "section[id]"
+    );
+
+    const allNavLinks = document.querySelectorAll(
+        ".navbar-nav .nav-link"
+    );
+
+    function updateActiveNavigation() {
+
+        let currentSection = "home";
+
+        sections.forEach(function (section) {
+
+            const sectionTop = section.offsetTop - 150;
+
+            if (window.scrollY >= sectionTop) {
+                currentSection = section.getAttribute("id");
+            }
+
+        });
+
+        allNavLinks.forEach(function (link) {
+
+            link.classList.remove("active");
+
+            if (
+                link.getAttribute("href") === "#" + currentSection
+            ) {
+                link.classList.add("active");
+            }
+
+        });
+
+    }
+
+    window.addEventListener("scroll", updateActiveNavigation);
+
+    updateActiveNavigation();
+
+
+    // Contact button placeholder
+    const contactButton = document.getElementById("contactButton");
+
+    if (contactButton) {
+
+        contactButton.addEventListener("click", function (event) {
+
+            event.preventDefault();
+
+            alert(
+                "The official contact destination needs to be configured."
+            );
+
+        });
+
+    }
+
+});
+
+</script>
+</body>
+
+</html>
